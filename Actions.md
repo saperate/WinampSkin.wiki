@@ -1,5 +1,5 @@
 * [Button](Actions#Button)
-* [Toggle Button](Actions#ToggleButton)
+* [Toggle Button](Actions#Toggle-Button)
 
 ## Button
 PLAY, \
@@ -7,7 +7,7 @@ STOP, \
 PAUSE, \
 SWITCH (switches layout, needs to have `param="layout_name"`)
 
-## Toggle Button
+## Toggle-Button
 SHUFFLE,\
 REPEAT,\
 CROSSFADE
