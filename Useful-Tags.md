@@ -63,3 +63,18 @@ Basically an image
 				`image="layer.strip"`		Reference to the bitmap\
 				`x="80" y="80"` Width and height of the image \
 			`/>`Self closing
+
+## AnimatedLayer
+Instead of importing an image and making it static, this breaks up the image into multiple parts. It then cycles it, making an animated image!\
+`<AnimatedLayer`\
+				`x="80" y="80"`	Position of the animation\
+				`image="anim.layer1"`		Reference to the bitmap\
+				`w="25" h="50"`			Width and height of the FRAME, so if you had
+										  a 12 frame animation with a canvas 120px by 120px
+										  you would put 10px by 120px
+										  You can reverse the order.\
+				`autoplay="1"`	1 = play on loading, 0 = don't\
+				`autoreplay="1"`		1 = loop, 0 = play once\
+				`id="animated"`		Seems to be used when referenced by other components?\
+				`speed="12"`			Speed in fps\
+			`/>`Self closing
