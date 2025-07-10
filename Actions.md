@@ -1,5 +1,6 @@
 * [Button](Actions#Button)
 * [Toggle Button](Actions#Toggle-Button)
+* [Slider](Actions#slider)
 
 ## Button
 PLAY, \
@@ -11,3 +12,6 @@ SWITCH (switches layout, needs to have `param="layout_name"`)
 SHUFFLE,\
 REPEAT,\
 CROSSFADE
+
+## Slider
+SEEK
