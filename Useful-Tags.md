@@ -33,7 +33,7 @@ Stores a bunch of elements, think buttons, layouts, images \
 ## Button
 Used to do a specific action when pressed \
 `<button`\
-				`id="play"` 	Seems to be used when referenced by other components?\
+				`id="play"` 	Used to be referenced elsewhere\
 				`x="80" y="200"` 	The position of the button\
 				`action="STOP"`	What the button can do, see [Button Actions](Actions#Button)\
 				`image="stop"` 	The button image when nothing is happening, defined with a bitmap\
@@ -48,11 +48,18 @@ Like its cousin button, except it works like a minecraft lever.  See [Toggle But
 ## Slider
 Slides a value up & down\
 `<slider`\
-				`id="seek"`		Seems to be used when referenced by other components?\
+				`id="seek"`		Used to be referenced elsewhere\
 				`thumb="slider.seek"`		Reference to the bitmap\
 				`hoverthumb="slider.seek.1"`		Reference to the bitmap\
 				`downthumb="slider.seek.2"`		Reference to the bitmap\
 				`action="seek"`		See [Slider Actions](Actions#slider)\
 				`x="" y=""`		Position of the slider\
 				`w="no." h="no."` How long the slider is\
-			`/>`
+			`/>`Self closing
+## Layer
+Basically an image
+`<layer`\
+				`id="layer1"`		Used to be referenced elsewhere\
+				`image="layer.strip"`		Reference to the bitmap\
+				`x="80" y="80"` Width and height of the image \
+			`/>`Self closing
