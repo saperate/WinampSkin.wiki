@@ -1,3 +1,4 @@
+* [element](Useful-Tags#element)
 * [bitmap](Useful-Tags#bitmap)
 * [container](Useful-Tags#container)
 * [layout](Useful-Tags#layout)
@@ -7,6 +8,8 @@
 * [layer](Useful-Tags#layer)
 * [animatedlayer](Useful-Tags#animatedlayer)
 
+## Element
+Starts the process of naming, this is where the bitmaps are put.
 
 ## Bitmap
 
