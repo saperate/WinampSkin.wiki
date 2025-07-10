@@ -10,9 +10,7 @@
 
 ## Bitmap
 
-Stores an image under a specific id, useful for multiple references
-
-## Example
+Stores an image under a specific id, useful for multiple references \
 `<bitmap ` \
 `id="play" ` Used to be referenced elsewhere \
 `file="Play.png"  ` The file to be opened, from the root of the skin \
