@@ -41,3 +41,6 @@ Used to do a specific action when pressed \
 				`downimage="stop.down"`		The button image when pressed\
 				`rectrgn="1"`		No idea what this does\
 `/>` Self closing
+
+## Toggle Button
+Like its cousin button, except it works like a minecraft lever.  See [Toggle Button Actions](Actions#Toggle-Button) instead.
