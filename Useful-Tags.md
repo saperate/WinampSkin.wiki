@@ -18,9 +18,9 @@ Stores an image under a specific id, useful for multiple references. \
 `/>` Self closing
 
 ## Container
-Stores a window \
+This is a window, every different window uses a different container \
 ` <container` \
-`id="main"` Used to be referenced elsewhere, main is special though\
+`id="main"` Used to be referenced elsewhere, main is special though since that marks it as the centrepiece\
 `>` Needs a closing tag
 
 ## Layout
