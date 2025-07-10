@@ -35,7 +35,7 @@ Used to do a specific action when pressed \
 `<button`\
 				`id="play"` 	Seems to be used when referenced by other components?\
 				`x="80" y="200"` 	The position of the button\
-				`action="STOP"`	What the button can do, see Button Actions below\
+				`action="STOP"`	What the button can do, see [Button Actions](Actions#Button)\
 				`image="stop"` 	The button image when nothing is happening, defined with a bitmap\
 				`hoverimage="stop.hover"` 	The button image when hovered by the mouse\
 				`downimage="stop.down"`		The button image when pressed\
