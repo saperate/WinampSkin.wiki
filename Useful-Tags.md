@@ -25,7 +25,7 @@ Stores a window \
 
 ## Layout
 Stores a bunch of elements, think buttons, layouts, images \
-`<layout \
-id="normal" Used to be referenced elsewhere \
-background="MainBackground.png" Optional \
+`<layout \`
+`id="normal"` Used to be referenced elsewhere \
+`background="MainBackground.png"` Optional \
 `>` Needs a closing tag
