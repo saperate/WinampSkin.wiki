@@ -44,3 +44,15 @@ Used to do a specific action when pressed \
 
 ## Toggle Button
 Like its cousin button, except it works like a minecraft lever.  See [Toggle Button Actions](Actions#Toggle-Button) instead.
+
+## Slider
+Slides a value up & down\
+`<slider`\
+				`id="seek"`		Seems to be used when referenced by other components?\
+				`thumb="slider.seek"`		Reference to the bitmap\
+				`hoverthumb="slider.seek.1"`		Reference to the bitmap\
+				`downthumb="slider.seek.2"`		Reference to the bitmap\
+				`action="seek"`		See [Slider Actions](Actions#slider)\
+				`x="" y=""`		Position of the slider\
+				`w="no." h="no."` How long the slider is\
+			`/>`
